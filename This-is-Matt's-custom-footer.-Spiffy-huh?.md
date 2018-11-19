@@ -1,1 +1,0 @@
-This is Matt's custom footer. 
