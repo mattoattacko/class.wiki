@@ -1,1 +1,1 @@
-Welcome to the class wiki!
+Welcome to Matt's Wiki, where we cover readings given in JS 401. 
