@@ -1,15 +1,15 @@
 ## Linked Lists Overview
 * A linked list is a sequence of nodes that are connected ("linked") to each other. Each node references the next node in the link. 
 * Linked lists are linear data structures and have a sequence and order to how they are constructed and traversed. 
-* Arrays need specific amounts of memory when created, all in one continued block. They are "static data structures" 
-* Linked lists don't need one specific amount of memory when created and can instead the memory they use can be spread all over the place. They are "dynamic data structures". 
+* Arrays need specific amounts of memory when created, all in one continued block. They are "**static data structures**" 
+* Linked lists don't need one specific amount of memory when created and can instead the memory they use can be spread all over the place. They are "**dynamic data structures**". 
 * Two types: Singly LL & Doubly LL
-* Singly LL: refers to the number of references that the node has. Singly LL only have one reference, which points to the next node in the list. 
-* Doubly LL: means that there are two references w/in the node. There is a reference to both the "next" and "previous" nodes. 
-* Node: individual links that populate a linked list containing the data for each link. 
-* "Next": All nodes have the "next" property that contains the reference to the next node. 
-* "Head": the reference to the first node in the linked list. 
-* "Current": the reference to the node that is currently being looked at. Usually used when traversing through a fully linked list. Usually we would reset the "current" to the "head" to make sure we are starting from the beginning of the linked list. 
+* _Singly LL_: refers to the number of references that the node has. Singly LL only have one reference, which points to the next node in the list. 
+* _Doubly LL_: means that there are two references w/in the node. There is a reference to both the "next" and "previous" nodes. 
+* _Node_: individual links that populate a linked list containing the data for each link. 
+* "_Next_": All nodes have the "next" property that contains the reference to the next node. 
+* "_Head_": the reference to the first node in the linked list. 
+* "_Current_": the reference to the node that is currently being looked at. Usually used when traversing through a fully linked list. Usually we would reset the "current" to the "head" to make sure we are starting from the beginning of the linked list. 
 
 ## Traversing Linked Lists
 * We use "next" in each node to tell us where the next reference point is. It lets us extract the data correctly. 
