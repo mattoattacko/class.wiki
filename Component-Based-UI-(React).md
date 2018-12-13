@@ -18,4 +18,9 @@
 * **React elements** are like descriptions of what you want to see on the screen. React reads the objects and uses them to construct the DOM and keep it up to date. 
 
 # Rendering Elements 
-*
+* An element describes what we want to see on the screen.
+* React elements are plain objects, and cheap to make (resource wise). 
+* Elements != components. Elements are what components are made of.
+* React applications usually only have a single root DOM node. 
+* React elements are immutable and you can't change its children or attributes once created. 
+* React only updates what is necessary. It does this by having the React DOM compare the element and its children to the previous one, and only applies the DOM updates necessary to bring the DOM to the state we wanted. 
